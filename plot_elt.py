@@ -161,10 +161,6 @@ def main():
     dates = year_dates()
     plot_leisure_time([TORONTO, MONTREAL, NEW_YORK, IQALUIT, PANAMA_CITY], dates)
 
-    # suninfo = PANAMA_CITY.suninfo(dates)
-    # print(f"\n{PANAMA_CITY.name}")
-    # compute_leisure_time(suninfo, verbose=True)
-
     if args.show:
         plt.show()
 
